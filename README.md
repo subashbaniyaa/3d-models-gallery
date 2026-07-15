@@ -1,6 +1,6 @@
-## Animated Triceratops Skeleton Viewer
+## 3D Models Gallery
 
-![Triceratops Skeleton Viewer](assets/preview.png)
+![Gallery](assets/gallery.png)
 
 ## Dependencies (CDN — no install needed)
 
