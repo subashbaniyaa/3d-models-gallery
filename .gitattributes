@@ -1,0 +1,2 @@
+attached_assets/earth_1784125604647.glb filter=lfs diff=lfs merge=lfs -text
+assets/earth.glb filter=lfs diff=lfs merge=lfs -text
