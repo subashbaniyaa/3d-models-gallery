@@ -1,4 +1,4 @@
-## 3D Models Gallery
+**3D Models Gallery**
 
 ![Gallery](assets/gallery.png)
 
